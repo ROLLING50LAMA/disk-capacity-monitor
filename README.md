@@ -30,4 +30,3 @@ python -m unittest discover -s tests -v
 
 - **Prompts used (in brief)**: Provided the project specification and asked for a zero-dependency Python CLI (`alerts.py`), unit tests covering real-data edge cases, and sample inputs.
 - **Assumptions & edge cases verified**: Confirmed `days_to_full` waits for `lookback_days` transitions before evaluating (and resets on recovery), `daily_growth_gb` breaks streaks on missing calendar days, `inode_divergence` compares against the prior snapshot, and `fractions.Fraction` eliminates IEEE-754 float boundary misses.
-- **Manual review / changes**: *(Add any specific edits or test cases you customized before final submission.)*
